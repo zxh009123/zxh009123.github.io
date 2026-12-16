@@ -46,6 +46,8 @@ sections:
       subtitle: ''
       text: |-
         <ul>
+        <li><p>[2026.11] I am honored to receive the IPAI Postdoctoral Fellowship at Purdue University! Many thanks to my mentors, Dr. [Jianing Li](https://www.mcmp.purdue.edu/faculty/li4578) and Dr. [Edward Delp](https://engineering.purdue.edu/~ace/), for their invaluable support and guidance.</p></li>
+        <li><p>[2026.10] My research proposal has been selected for the AMD University Program. Thank you to AMD for supporting my work!</p></li>
         <li><p>[2026.07] I am thrilled to share that I have joined Purdue University as a Postdoctoral Research Associate. My research will focus on AI for de novo drug discovery.</p></li>
         <li><p>[2026.02] 3 papers accepted to CVPR 2026, including 2 main track papers and 1 finding.</p></li>
         <li><p>[2025.12] Our Tutorial <b>Beyond Vision: Multimodal Perspectives for Cross-View Geo-Localization</b> has been selected to <a href="https://wacv.thecvf.com/Conferences/2026/Dates">WACV 2026</a>. Please refer to our <a href="https://zxh009123.github.io/WACV26_CVGL_Tutorial/">tutorial website</a> for more details. See you in Tucson!</p></li>
@@ -56,7 +58,6 @@ sections:
         <li><p>[2025.02] I will serve as a reviewer in ICCV 2025.</p></li>
         <li><p>[2024.11] I will serve as a reviewer in CVPR 2025.</p></li>
         <li><p>[2024.11] I will co-organize <b>Cross-view Geo-localization: Current Challenges and Future Frontiers with GenAI</b> tutorial in <a href="https://wacv2025.thecvf.com/">WACV 2025</a>. Refer to our <a href="https://zxh009123.github.io/WACV25_CVGL_Tutorial/">tutorial website</a> for more details. See you in Tucson!</p></li>
-        <li><p>[2024.10] My co-authored paper <a href="https://arxiv.org/abs/2408.04224">GPG2A</a> has been accepted to WACV 2025. Please check the <a href="https://ahmadarrabi.github.io/GPG2A_web/">project webpage</a> for more details.</p></li>
         <li><p>[2024.9] My paper <a href="https://arxiv.org/abs/2308.09624">GeoDTR+</a> has been accepted by IEEE TPAMI. The code and weights have been open-sourced on the <a href="https://github.com/zxh009123/GeoDTR_plus">GitHub</a> page.</p></li>
         </ul>
     design:

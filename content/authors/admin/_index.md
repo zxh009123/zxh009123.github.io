@@ -20,7 +20,7 @@ superuser: true
 highlight_name: true
 
 # Role/position/tagline
-role: Postdoc at Purdue University
+role: IPAI Postdoctoral Fellow at Purdue University
 
 # Organizations/Affiliations to display in Biography blox
 organizations:
@@ -148,6 +148,9 @@ languages:
 #   Only `title`, `awarder`, and `date` are required.
 #   Begin multi-line `summary` with YAML's `|` or `|2-` multi-line prefix and indent 2 spaces below.
 awards:
+  - title: Institute for Physical Artificial Intelligence (IPAI) Postdoctoral Fellowship
+    date: '2026-11-30'
+    awarder: 'Institute for Physical Artificial Intelligence, Purdue Universityz'
   - title: Outstanding Reviewer
     date: '2025-10-11'
     awarder: 'ACM Multimedia 2025 3rd Workshop on UAVs in Multimedia: Capturing the World from a New Perspective'
@@ -174,6 +177,6 @@ awards:
 
 ## About Me
 
-🎯 I am a Postdoctoral Researcher at Purdue University working with Dr. [Jianing Li](https://www.mcmp.purdue.edu/faculty/li4578). I earned my Ph.D. in Computer Science from the University of Vermont under the supervision of Dr. [Safwan Wshah](https://www.wshahaigroup.com/) in 2026. Prior to my Ph.D., I received an M.Sc. from the University of California, Santa Cruz in 2020, and a B.Sc. from Michigan State University in 2017.
+🎯 I am an IPAI postdoctoral fellow at Purdue University working with Dr. [Jianing Li](https://www.mcmp.purdue.edu/faculty/li4578) and Dr. [Edward Delp](https://engineering.purdue.edu/~ace/). I earned my Ph.D. in Computer Science from the University of Vermont under the supervision of Dr. [Safwan Wshah](https://www.wshahaigroup.com/) in 2026. Prior to my Ph.D., I received an M.Sc. from the University of California, Santa Cruz in 2020, and a B.Sc. from Michigan State University in 2017.
 
 📚 My current research focuses on the intersection of artificial intelligence and drug discovery, with a specific emphasis on de novo antimicrobial peptide design. In parallel, I maintain a strong research interest in computer vision and generative models. This includes the exploration of visual geo-localization, diffusion models, diffusion-based Large Language Models (dLLMs), and remote sensing applications. Always open to new collaborations! Feel free to shoot me an [email](mailto:xiaohan.zhang.research@gmail.com), if you are interested. 😃
