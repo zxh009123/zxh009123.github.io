@@ -46,7 +46,7 @@ sections:
       subtitle: ''
       text: |-
         <ul>
-        <li><p>[2026.11] I am honored to receive the IPAI Postdoctoral Fellowship at Purdue University! Many thanks to my mentors, Dr. [Jianing Li](https://www.mcmp.purdue.edu/faculty/li4578) and Dr. [Edward Delp](https://engineering.purdue.edu/~ace/), for their invaluable support and guidance.</p></li>
+        <li><p>[2026.11] I am honored to receive the IPAI Postdoctoral Fellowship at Purdue University! Many thanks to my mentors, <a href="https://www.mcmp.purdue.edu/faculty/li4578">Dr. Jianing Li</a> and <a href="https://engineering.purdue.edu/~ace/">Dr. Edward Delp</a>, for their invaluable support and guidance.</p></li>
         <li><p>[2026.10] My research proposal has been selected for the AMD University Program. Thank you to AMD for supporting my work!</p></li>
         <li><p>[2026.07] I am thrilled to share that I have joined Purdue University as a Postdoctoral Research Associate. My research will focus on AI for de novo drug discovery.</p></li>
         <li><p>[2026.02] 3 papers accepted to CVPR 2026, including 2 main track papers and 1 finding.</p></li>
