@@ -46,7 +46,7 @@ sections:
       subtitle: ''
       text: |-
         <ul>
-        <li><p>[2026.12] I will co-organize <b>From Image Geolocation to Spatial Intelligence: Reasoning, Scaling, and Cross-View Understanding</b> in <a href="https://wacv.thecvf.com/virtual/2027/tutorial/5013">WACV 2026</a>. Please refer to our <a href="https://ayeshabulehyeh.github.io/WACV2027-Tutorial/">tutorial website</a> for more details. See you in Orlando!</p></li>
+        <li><p>[2026.12] I will co-organize <b>From Image Geolocation to Spatial Intelligence: Reasoning, Scaling, and Cross-View Understanding</b> in <a href="https://wacv.thecvf.com/virtual/2027/tutorial/5013">WACV 2027</a>. Please refer to our <a href="https://ayeshabulehyeh.github.io/WACV2027-Tutorial/">tutorial website</a> for more details. See you in Orlando!</p></li>
         <li><p>[2026.11] I am honored to receive the IPAI Postdoctoral Fellowship at Purdue University! Many thanks to my mentors, <a href="https://www.mcmp.purdue.edu/faculty/li4578">Dr. Jianing Li</a> and <a href="https://engineering.purdue.edu/~ace/">Dr. Edward Delp</a>, for their invaluable support and guidance.</p></li>
         <li><p>[2026.10] My research proposal has been selected for the AMD University Program. Thank you to AMD for supporting my work!</p></li>
         <li><p>[2026.07] I am thrilled to share that I have joined Purdue University as a Postdoctoral Research Associate. My research will focus on AI for de novo drug discovery.</p></li>
