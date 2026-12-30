@@ -46,19 +46,17 @@ sections:
       subtitle: ''
       text: |-
         <ul>
+        <li><p>[2026.12] I will co-organize <b>Beyond Vision: Multimodal Perspectives for Cross-View Geo-Localization</b> in <a href="https://wacv.thecvf.com/virtual/2027/tutorial/5013">WACV 2026</a>. Please refer to our <a href="https://ayeshabulehyeh.github.io/WACV2027-Tutorial/">tutorial website</a> for more details. See you in Orlando!</p></li>
         <li><p>[2026.11] I am honored to receive the IPAI Postdoctoral Fellowship at Purdue University! Many thanks to my mentors, <a href="https://www.mcmp.purdue.edu/faculty/li4578">Dr. Jianing Li</a> and <a href="https://engineering.purdue.edu/~ace/">Dr. Edward Delp</a>, for their invaluable support and guidance.</p></li>
         <li><p>[2026.10] My research proposal has been selected for the AMD University Program. Thank you to AMD for supporting my work!</p></li>
         <li><p>[2026.07] I am thrilled to share that I have joined Purdue University as a Postdoctoral Research Associate. My research will focus on AI for de novo drug discovery.</p></li>
         <li><p>[2026.02] 3 papers accepted to CVPR 2026, including 2 main track papers and 1 finding.</p></li>
-        <li><p>[2025.12] Our Tutorial <b>Beyond Vision: Multimodal Perspectives for Cross-View Geo-Localization</b> has been selected to <a href="https://wacv.thecvf.com/Conferences/2026/Dates">WACV 2026</a>. Please refer to our <a href="https://zxh009123.github.io/WACV26_CVGL_Tutorial/">tutorial website</a> for more details. See you in Tucson!</p></li>
+        <li><p>[2025.12] I will co-organize <b>Beyond Vision: Multimodal Perspectives for Cross-View Geo-Localization</b> in <a href="https://wacv.thecvf.com/virtual/2026/tutorial/1249">WACV 2026</a>. Please refer to our <a href="https://zxh009123.github.io/WACV26_CVGL_Tutorial/">tutorial website</a> for more details. See you in Tucson!</p></li>
         <li><p>[2025.09] I recieved $1000 Google Cloud Research Credits. Thanks Google for supporting my research!</p></li>
         <li><p>[2025.07] My co-authored paper <a href="https://arxiv.org/abs/2507.04107">VICI</a> has been accepted to ACMMM 2025 Workshop UAVs in Multimedia. Please check the <a href="https://github.com/tavisshore/VICI/tree/main">project webpage</a> for more details.</p></li>
         <li><p>[2025.07] I will serve as a PC member in AAAI 2026.</p></li>
         <li><p>[2025.05] I will serve as a PC member in ECAI 2025.</p></li>
-        <li><p>[2025.02] I will serve as a reviewer in ICCV 2025.</p></li>
-        <li><p>[2024.11] I will serve as a reviewer in CVPR 2025.</p></li>
         <li><p>[2024.11] I will co-organize <b>Cross-view Geo-localization: Current Challenges and Future Frontiers with GenAI</b> tutorial in <a href="https://wacv2025.thecvf.com/">WACV 2025</a>. Refer to our <a href="https://zxh009123.github.io/WACV25_CVGL_Tutorial/">tutorial website</a> for more details. See you in Tucson!</p></li>
-        <li><p>[2024.9] My paper <a href="https://arxiv.org/abs/2308.09624">GeoDTR+</a> has been accepted by IEEE TPAMI. The code and weights have been open-sourced on the <a href="https://github.com/zxh009123/GeoDTR_plus">GitHub</a> page.</p></li>
         </ul>
     design:
       columns: '1'
